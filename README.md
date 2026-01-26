@@ -1,5 +1,4 @@
-# 💫 About Me:
-I am Student <br>I am looking for internship<br>currently I am learning AI and ML<br>
+I am a motivated Computer Science student actively seeking internship opportunities. I am currently learning Artificial Intelligence and Machine Learning and enjoy building projects that strengthen my problem-solving and programming skills.
 
 
 ## 🌐 Socials:
